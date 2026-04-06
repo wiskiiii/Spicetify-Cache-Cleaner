@@ -1,0 +1,18 @@
+{
+    "name": "Cache Cleaner +",
+    "description": "Automatically clear Spotify cache on a schedule or when it exceeds a size threshold",
+    "preview": "screenshot.png",
+    "main": "cacheCleaner.js",
+    "readme": "README.md",
+    "authors": [
+        {
+            "name": "kyrie25",
+            "url": "https://github.com/kyrie25"
+        },
+        {
+            "name": "wiskiiii",
+            "url": "https://github.com/wiskiiii"
+        }
+    ],
+    "tags": ["cache", "cleanup", "utilities", "storage"]
+}
